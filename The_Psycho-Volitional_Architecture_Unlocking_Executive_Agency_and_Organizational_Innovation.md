@@ -1,5 +1,5 @@
 # The Psycho-Volitional Architecture: Unlocking Executive Agency and Organizational Innovation
-**Author:** F. Dion, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))  
+**Author:** Dion Fryson, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))  
 **White Paper Series: Advanced Cognitive Dynamics in Leadership**
 
 ---
@@ -219,5 +219,5 @@ Shifting focus from downstream effects (behaviors, KPIs) to upstream cause (The 
 
 ---
 **Formal TUOS Press Citation:**
-F. Dion, Ph.D. (2024). *The Psycho-Volitional Architecture: Unlocking Executive Agency and Organizational Innovation*. TUOS Press. DOI: [10.5281/zenodo.18398476](https://doi.org/10.5281/zenodo.18398476).
+Dion Fryson, Ph.D. (2024). *The Psycho-Volitional Architecture: Unlocking Executive Agency and Organizational Innovation*. TUOS Press. DOI: [10.5281/zenodo.18398476](https://doi.org/10.5281/zenodo.18398476).
 ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897)
